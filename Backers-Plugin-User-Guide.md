@@ -10,7 +10,7 @@ You can get the plugin on the Unreal Engine Marketplace.
 
 ## How-to...
 
-* [Create a Tester Account and connect to it on a tester machine](CreatingTesterAccount)
+* [Create a Tester Account and connect to it on a tester machine](Creating-Tester-Account)
 
 
 ## Frequently Asked Questions
