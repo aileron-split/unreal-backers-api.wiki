@@ -2,21 +2,15 @@ Welcome to the Backers Plugin Documentation Home Page!
 
 # Backers Plugin
 
-[Users Guide](BackersPluginUsersGuide)
-
-[Marketplace Page]()
-
-[Quick Start](https://github.com/aileron-split/unreal-backers-api/blob/main/INSTALL.md#configure-unreal-engine-plugin)
-
+* [Users Guide](BackersPluginUsersGuide)
+* [Marketplace Page]()
+* [Quick Start](https://github.com/aileron-split/unreal-backers-api/blob/main/INSTALL.md#configure-unreal-engine-plugin)
 
 # Backers API
 
-[Users Guide](BackerAPIUsersGuide)
-
-[GitHub Repository](https://github.com/aileron-split/unreal-backers-api)
-
-[Install Instructions](https://github.com/aileron-split/unreal-backers-api/blob/main/INSTALL.md#setup-backers-api-server)
-
+* [Users Guide](BackerAPIUsersGuide)
+* [GitHub Repository](https://github.com/aileron-split/unreal-backers-api)
+* [Install Instructions](https://github.com/aileron-split/unreal-backers-api/blob/main/INSTALL.md#setup-backers-api-server)
 
 # Video Tutorials
 
