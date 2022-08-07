@@ -17,6 +17,6 @@ You can get the plugin on the Unreal Engine Marketplace.
 
 Q: I connected my Patreon account successfully but when I update the code it just remains in Non-backer state, how can I fix this?
 
-A: Most likely the problem are unwanted special characters in copy/pasted information in the Private key for the game version in Project Settings. Clearing the Private key field and copying it again from the Game version page in Backers API Administration interface should fix the issue.
+A: Most likely the problem are causing unwanted special characters in copy/pasted information in the Private key for the game version in Project Settings. Clearing the Private key field and copying the private key text again from the Game version page in Backers API Administration interface should fix the issue.
 
 
