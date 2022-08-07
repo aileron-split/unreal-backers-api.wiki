@@ -14,6 +14,6 @@ Welcome to the Backers Plugin Documentation Home Page!
 
 # Video Tutorials
 
-[Tutorial Playlist on YouTube](https://youtube.com/playlist?list=PLaBGYdW1AFebsNeYJuV8UV4INdV-1yOks)
+* [Tutorial Playlist on YouTube](https://youtube.com/playlist?list=PLaBGYdW1AFebsNeYJuV8UV4INdV-1yOks)
 
 
