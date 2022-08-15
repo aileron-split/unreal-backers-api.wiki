@@ -2,7 +2,7 @@ Welcome to the Backers Plugin Documentation Home Page!
 
 # Backers Plugin
 
-* [Users Guide](BackersPluginUsersGuide)
+* [Users Guide](Backers-Plugin-User-Guide)
 * [Marketplace Page](https://www.unrealengine.com/marketplace/en-US/product/backers-plugin)
 * [Quick Start](https://github.com/aileron-split/unreal-backers-api/blob/main/INSTALL.md#configure-unreal-engine-plugin)
 
