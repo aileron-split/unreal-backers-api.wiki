@@ -2,7 +2,7 @@ Backers Unreal Engine Plugin provides a framework for Unreal Engine developers t
 
 This wiki is the User Documentation for the plugin.
 
-You can get the plugin on the Unreal Engine Marketplace.
+You can get the plugin on the [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/product/backers-plugin).
 
 ## Contents
 
